@@ -1,0 +1,6 @@
+{
+  "name": "DOJO — The Interactive Learning Lab",
+  "description": "An installable local-first interactive programming lab by Soma Roy (Brainware University), connecting karate discipline to 47 hands-on labs in C, Python, DSA, SQLite DBMS, and Web Development.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
